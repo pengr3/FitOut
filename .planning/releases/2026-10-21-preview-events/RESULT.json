@@ -1,7 +1,7 @@
 {
   "recordedAt": "2026-10-21T07:33:38.544Z",
   "timezone": "Asia/Manila",
-  "status": "engineering_verified_staff_acceptance_awaiting_user",
+  "status": "rollout_verified_owner_accepted",
   "phase": 27,
   "phaseCompletionUnchanged": true,
   "production": {
@@ -65,7 +65,7 @@
       "hostVerification": "accepted",
       "requestAndCancellation": "accepted",
       "listingWizardEntry": "accepted",
-      "staffConsole": "awaiting_user_sign_in"
+      "staffConsole": "accepted"
     },
     "guidedRequest": {
       "bookingId": "9beb36eb-072b-4e9f-9860-696fda21f0db",
@@ -87,7 +87,28 @@
       "entryAccepted": true,
       "publication": "unpublished",
       "scope": "wizard entry and progress; full listing authoring not re-executed in this acceptance"
-    }
+    },
+    "staffSignIn": {
+      "observedAt": "2026-10-21T08:53:37.236Z",
+      "authenticated": true,
+      "identity": "staff@preview.fitout.invalid",
+      "route": "/ops",
+      "reviewQueueVisible": true,
+      "staffManagementVisible": true,
+      "queue": "clear",
+      "ownerAcceptance": "accepted",
+      "diagnosis": "A separate duplicate tab still showed sign-in; the actual user tab already held a valid staff session. No credential reset or auth code change performed."
+    },
+    "ownerAcceptanceComplete": true,
+    "acceptanceScope": [
+      "confirmed booking view",
+      "checked host-verification view",
+      "request/no-charge explanation",
+      "unpaid request cancellation",
+      "listing wizard entry and progress",
+      "authenticated staff-console entry with empty review queue and staff management"
+    ],
+    "opsSignIn": "https://fitout-ops-git-codex-event-driven-background-pengr3s-projects.vercel.app/login"
   },
   "launch": {
     "broadMoneyRelease": "hold",
@@ -99,5 +120,6 @@
       "full agreement, final terms and publication decision"
     ],
     "unusedDiditLiveApp": "disconnected; no keys integrated; no support message sent"
-  }
+  },
+  "acceptedAt": "2026-10-21T08:54:18.081Z"
 }

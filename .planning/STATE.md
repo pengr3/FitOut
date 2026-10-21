@@ -5,10 +5,10 @@ milestone_name: Verification & Operations — Phases 18–23 (IN PROGRESS)
 current_phase: 27
 current_phase_name: App Subdomain & Marketing Website
 status: phase_complete
-stopped_at: "Phase27 complete; event rollout and Neon idle verified; Preview staff acceptance awaits sign-in"
-last_updated: "2026-10-21T07:30:16.243Z"
+stopped_at: "Phase27 complete; event rollout, Neon idle and all six guided Preview checks accepted"
+last_updated: "2026-10-21T08:54:18.081Z"
 last_activity: 2026-10-21
-last_activity_desc: Neon idle and event delivery verified; owner accepted booking, verification, request/cancel and wizard entry; staff acceptance pending
+last_activity_desc: Production compute/event verification and six guided owner Preview checks complete; financial/terms holds independent
 state_head: b19ec758
 progress:
   # v1.2 spans SEVEN phases: 18 and 18.1 (built ahead of the cycle, complete and
@@ -63,7 +63,7 @@ progress:
   percent: 23
 ---
 
-Latest rollout October 21: PR22 merged and deployed; six demo listings unlisted with history retained; Preview isolated with tested provider callbacks; durable task delivery and Production Neon idle verified (15:09:32 Manila suspension). Confirmed booking, checked host view and request/cancellation accepted by owner; staff review pending; listing-wizard entry accepted. Broad money-release and terms holds remain independent. Read [rollout result](releases/2026-10-21-preview-events/RESULT.md), [walkthrough](releases/2026-10-21-preview-events/WALKTHROUGH.md) and [reconciled launch gates](releases/2026-10-21-preview-events/LAUNCH-GATES.md). No phase/plan counters changed. Earlier deployment and receiver identifiers below are dated history.
+Latest rollout October 21: PR22 merged and deployed; six demo listings unlisted with history retained; Preview isolated with tested provider callbacks; durable task delivery and Production Neon idle verified (15:09:32 Manila suspension). All six guided Preview checks accepted by owner, including authenticated staff console and listing-wizard entry. Broad money-release and terms holds remain independent. Read [rollout result](releases/2026-10-21-preview-events/RESULT.md), [walkthrough](releases/2026-10-21-preview-events/WALKTHROUGH.md) and [reconciled launch gates](releases/2026-10-21-preview-events/LAUNCH-GATES.md). No phase/plan counters changed. Earlier deployment and receiver identifiers below are dated history.
 
 
 Latest public release 2026-10-14T01:37:54.695Z: the owner authorized public Contact after Phase27 completion. WebHs/native876 is READY and serves all five web aliases; Contact=true, verification=false, Ops=false. One public browser inquiry has exact-deployment POST200/ResendDelivered proof; natural9:21monitor completed active/quotaAvailabletrue with0pending/stale. OriginalG8financial receiver/private query/14functions and separate1Contact monitor retained. Public Contact remains enabled; no new phase/plan/count, account, schema or financial change. Read releases/2026-10-14-contact-public/RESULT.md/.json. Earlier keep-disabled paragraphs are dated history.
@@ -175,8 +175,8 @@ ALONE**, worktrees stay OFF so plans run SEQUENTIALLY on `dev`. **Next: `/gsd-pl
 Phase: 27 — App Subdomain & Marketing Website
 Plan: 21/21 numbered plans complete; 2 supporting completion records
 Status: Verified complete; Contact publicly enabled and sending/monitoring verified
-Last activity: 2026-10-21 — Event rollout, Preview isolation and Neon idle verified; guided owner acceptance in progress
-Next: Finish guided Preview staff-console acceptance, then review independent financial/terms launch gates. No new numbered phase started.
+Last activity: 2026-10-21 — Event rollout, Preview isolation and Neon idle verified; guided owner acceptance complete
+Next: Review the independent recurring-payout, money-operations, return/release and binding-terms launch gates. This rollout and guided Preview acceptance are complete; no new numbered phase started.
 
 ### Earlier position recorded October9 — superseded
 

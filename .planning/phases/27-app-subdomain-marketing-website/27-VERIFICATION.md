@@ -329,7 +329,7 @@ ci_auth_header_revision: 43cc1f1018ca209697736afabc75f87da37bfd65
 
 ## October 21 operational follow-through
 
-The original goal/score/source provenance remains unchanged. [PR22 rollout evidence](../../releases/2026-10-21-preview-events/RESULT.md) records production demo unlisting, isolated Preview, real sandbox callbacks, durable event delivery and observed Neon idle suspension. The owner accepted the confirmed booking and checked host-verification views; remaining guided acceptance is separate from the October14 phase closure. Recurring money release and binding terms remain independent holds.
+The original goal/score/source provenance remains unchanged. [PR22 rollout evidence](../../releases/2026-10-21-preview-events/RESULT.md) records production demo unlisting, isolated Preview, real sandbox callbacks, durable event delivery and observed Neon idle suspension. The owner accepted all six guided Preview checks: confirmed booking, checked host verification, request explanation, unpaid cancellation, listing-wizard entry and authenticated staff-console entry. This later acceptance remains separate from the October14 phase closure. Recurring money release and binding terms remain independent holds.
 
 ## Current Git integration addendum — 2026-10-14T02:30:59.635Z
 

@@ -1274,7 +1274,7 @@ players can see how to get started.
 
 **Verified October 14, 2026:** All seven requirements, five roadmap outcomes and 21 numbered plans are complete. Prepared/deployed/live validation and the goal audit pass. The dated 35/35 matrix remains attributed to 588; current 6bb staff/customer and actual owner-confirmed inquiry/Reply-To/reply proofs are separate. Contact was disabled at phase closeout; its subsequent owner-authorized October14 public release is accepted with actual delivery and healthy monitoring. Payment/payout and binding-terms holds remain independent. See [public Contact release](releases/2026-10-14-contact-public/RESULT.md). See [Phase 27 verification](phases/27-app-subdomain-marketing-website/27-VERIFICATION.md) and the dated [roadmap review](phases/27-app-subdomain-marketing-website/27-ROADMAP-REVIEW.md).
 
-**October 21 operational follow-through:** Production demo listings are unlisted, isolated Preview and provider tests are working, PR22 event-driven recovery is deployed, and Neon idle suspension is verified. Owner acceptance is in progress. This adds no numbered plan or requirement and does not clear independent financial/terms holds. See [rollout result](releases/2026-10-21-preview-events/RESULT.md).
+**October 21 operational follow-through:** Production demo listings are unlisted, isolated Preview and provider tests are working, PR22 event-driven recovery is deployed, and Neon idle suspension is verified. The owner accepted all six guided Preview checks, including staff-console entry. This adds no numbered plan or requirement and does not clear independent financial/terms holds. See [rollout result](releases/2026-10-21-preview-events/RESULT.md).
 
 **Scope captured from the user (2026-10-08):**
 

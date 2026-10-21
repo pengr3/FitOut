@@ -1,6 +1,6 @@
 # Preview isolation and event-driven rollout — October 21, 2026
 
-Engineering verification is complete. Guided owner acceptance is in progress. Phase 27 remains complete; no new numbered phase, plan, requirement, or progress count is created.
+Engineering verification and all six guided owner acceptance checks are complete. Owner acceptance was recorded on October 21, 2026. Phase 27 remains complete; no new numbered phase, plan, requirement, or progress count is created.
 
 ## Production result
 
@@ -26,10 +26,14 @@ Hosted tests proved request creation/cancellation, expiry wakeup, test checkout 
 
 ## Owner acceptance
 
-The owner accepted the confirmed test booking view, its date/time/total/cancellation policy, checked host-verification view, no-charge request explanation, and request cancellation on October 21. Guided request FIT-94NAWF42 created no checkout or payment. After its actual UI cancellation, Preview readback showed both expiry and pre-SLA reminder tasks cancelled and both planners completed. The existing storage representation is declined; the UI accurately says You cancelled this request. The owner also accepted the empty host-grid entry and 9-step listing-wizard entry; its new draft remains unpublished. Preview Ops is awaiting the separate staff sign-in. The remaining guided checks are recorded in [WALKTHROUGH.md](WALKTHROUGH.md). Engineering observations are not substituted for the owner's acceptance.
+The owner accepted the confirmed test booking view, its date/time/total/cancellation policy, checked host-verification view, no-charge request explanation, and request cancellation on October 21. Guided request FIT-94NAWF42 created no checkout or payment. After its actual UI cancellation, Preview readback showed both expiry and pre-SLA reminder tasks cancelled and both planners completed. The existing storage representation is declined; the UI accurately says You cancelled this request. The owner also accepted the empty host-grid entry and 9-step listing-wizard entry; its new draft remains unpublished. The owner then signed into Preview Ops as the isolated staff fixture and accepted the Review queue, clear-queue state and Staff management. All six guided checks are recorded in [WALKTHROUGH.md](WALKTHROUGH.md). Engineering observations are not substituted for the owner's acceptance.
 
 ## Independent launch holds
 
 A live payout canary already succeeded on October 7; see [the Phase 26 addendum](https://github.com/pengr3/FitOut/blob/b19ec758543154f2f2837de07991b3959771912a/.planning/phases/26-settlement-aware-host-payouts/26-FIRST-LIVE-API-PAYOUT-AND-FEE-POLICY.md). It does not prove Friday automation or authorize broad recurring release. [LAUNCH-GATES.md](LAUNCH-GATES.md) reconciles the remaining operations and terms items. No money movement or operative terms publication occurred in this closeout.
 
 Machine-readable evidence: [RESULT.json](RESULT.json). Existing identifiers refer to synthetic fixtures or deployment/job evidence; no credentials, bypass tokens, provider signatures or bank details are retained here.
+
+## Final owner acceptance
+
+Accepted 2026-10-21T08:54:18.081Z (Asia/Manila date: October 21). The successful staff session was already present in the actual user tab while a separate duplicate tab displayed sign-in. The signed-in console was brought forward and the duplicate closed. No credential reset, auth implementation change, staff grant, invitation, listing approval, live transfer, or binding-terms publication occurred. This acceptance covers the six screens/actions listed in RESULT.json; full listing authoring and populated staff-decision regression remain the existing CI evidence.

@@ -6,7 +6,7 @@ This record distinguishes current engineering evidence from older checkpoints. I
 | --- | --- | --- |
 | Production demo catalogue | Six identified fixtures unlisted; zero published listings at final readback; history retained | Publish only real, approved host inventory through normal workflow |
 | Compute and scheduling | Production Neon idle observed; durable delivery works; old scan triggers replaced | Closed for this rollout; observe normal workload rather than repeatedly querying for idle |
-| Preview acceptance | Provider and automated checks pass; confirmed booking and checked host view accepted by owner | Finish guided request/cancel and listing/Ops review |
+| Preview acceptance | Provider and automated checks pass; all six guided owner checks accepted | Closed for this rollout; full financial/terms acceptance stays separate |
 | First live outbound payout | October 7 addendum proves one reconciled live canary | Do not repeat that transfer; it is already Paid |
 | Recurring Friday payouts | Implementation and schedule exist; production sweep remains Paused | Controlled Friday cohort/funding/settlement/duplicate/recovery proof and separate release decision |
 | Money operations | Durable alert/recovery mechanisms exist | Named monitored owner, observed receipt/acknowledgement/escalation, and failed/uncertain recovery acceptance |
