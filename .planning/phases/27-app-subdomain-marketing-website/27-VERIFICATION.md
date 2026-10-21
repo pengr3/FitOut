@@ -327,6 +327,10 @@ ci_auth_header_revision: 43cc1f1018ca209697736afabc75f87da37bfd65
 
 # Phase27 goal verification
 
+## October 21 operational follow-through
+
+The original goal/score/source provenance remains unchanged. [PR22 rollout evidence](../../releases/2026-10-21-preview-events/RESULT.md) records production demo unlisting, isolated Preview, real sandbox callbacks, durable event delivery and observed Neon idle suspension. The owner accepted the confirmed booking and checked host-verification views; remaining guided acceptance is separate from the October14 phase closure. Recurring money release and binding terms remain independent holds.
+
 ## Current Git integration addendum — 2026-10-14T02:30:59.635Z
 
 The original6bb closure below is dated history. Public Contact was subsequently enabled and verified in .planning/releases/2026-10-14-contact-public/RESULT.md. The owner's later marketing UI is now integrated on codex/phase27-marketing-ui, with1510design/659selected-unit assertions, successful build/type/lint,42combined browser cases and the L1 audit. See .planning/notes/phase27-marketing-ui-shipping-20261014.md for exact source cohorts, failures/repairs and retained limits. The current fingerprint covers the reviewed overlay; closure_covered_digest preserves the original immutable closure identity. No later live test is attributed to this UI source.

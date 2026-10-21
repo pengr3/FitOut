@@ -1,0 +1,103 @@
+{
+  "recordedAt": "2026-10-21T07:33:38.544Z",
+  "timezone": "Asia/Manila",
+  "status": "engineering_verified_staff_acceptance_awaiting_user",
+  "phase": 27,
+  "phaseCompletionUnchanged": true,
+  "production": {
+    "commit": "b19ec758543154f2f2837de07991b3959771912a",
+    "pr": "https://github.com/pengr3/FitOut/pull/22",
+    "webDeployment": "dpl_EQvGySzQmxhSChN2u5YpFXQxNUFZ",
+    "opsDeployment": "dpl_BFeF1HtXzHJuNdXWoBzmHhYqnzF8",
+    "backgroundMode": "events",
+    "publishedListings": 0,
+    "knownDemoListingsUnlisted": 6,
+    "bookingsPreserved": 4,
+    "payoutLedgerRowsPreserved": 1,
+    "migration": "0039_background_tasks",
+    "eligibleUnpublishedTasksAtRolloutReadback": 0
+  },
+  "neon": {
+    "project": "misty-bar-13534461",
+    "endpoint": "ep-aged-bonus-b3n08ajs",
+    "observedState": "idle",
+    "lastActiveAt": "2026-10-21T07:04:12Z",
+    "suspendedAt": "2026-10-21T07:09:32Z",
+    "suspensionObservedAt": "2026-10-21T07:24:00Z",
+    "verificationMethod": "Neon control API; no SQL query used for idle observation",
+    "timeoutSettingUnchanged": true
+  },
+  "inngest": {
+    "environment": "production",
+    "observedAt": "2026-10-21T07:26:00Z",
+    "usage": 37316,
+    "limit": 50000,
+    "usagePercent": 74.632,
+    "latestNewRunQueuedAt": "2026-10-21T06:57:25Z",
+    "lastFrequentScanQueuedAt": "2026-10-21T06:40:43Z",
+    "successfulRecoveryRun": "01M5EKZV0RK4F9AZHRW90R276H",
+    "historicalFailedRecoveryRun": "01M5EK9QFCR1Y2S37GR7BN0ASP",
+    "remainingSleepingRun": "01M5EKXARYXSN7PTVMG349WM9Z",
+    "payoutSweep": "paused",
+    "interpretation": "Observed idle window after rollout; not a monthly savings forecast. Historical failures and spent allowance remain."
+  },
+  "preview": {
+    "app": "https://fitout-web-git-codex-event-driven-background-pengr3s-projects.vercel.app",
+    "ops": "https://fitout-ops-git-codex-event-driven-background-pengr3s-projects.vercel.app",
+    "isolatedDatabase": true,
+    "separateAuthAndWorkerCredentials": true,
+    "paymongo": "test",
+    "didit": "shared existing Sandbox with dedicated Preview workflow and callback; original callback retained",
+    "payouts": "hold",
+    "emails": "exact tester allowlist",
+    "engineeringProofs": [
+      "request creation and cancellation",
+      "persisted expiry timer wakeup",
+      "PayMongo test checkout and real callback",
+      "duplicate callback idempotency",
+      "forged callback rejection",
+      "live payment signature rejected in Preview",
+      "app-created Didit Sandbox session approved through provider callback",
+      "no matching synthetic verification record in Production"
+    ],
+    "ownerAcceptance": {
+      "confirmedBooking": "accepted",
+      "hostVerification": "accepted",
+      "requestAndCancellation": "accepted",
+      "listingWizardEntry": "accepted",
+      "staffConsole": "awaiting_user_sign_in"
+    },
+    "guidedRequest": {
+      "bookingId": "9beb36eb-072b-4e9f-9860-696fda21f0db",
+      "reference": "FIT-94NAWF42",
+      "day": "2026-10-22",
+      "time": "14:00-15:00 Asia/Manila",
+      "quotedTotalCents": 68250,
+      "uiState": "You cancelled this request",
+      "storedState": "declined",
+      "hasCheckout": false,
+      "hasPayment": false,
+      "expiryTaskCancelled": true,
+      "preSlaReminderCancelled": true,
+      "plannersCompleted": true
+    },
+    "guidedDraft": {
+      "id": "c1678cb8-86c4-4a9b-b5ec-af2a3c19e46c",
+      "owner": "browser-created synthetic Preview host",
+      "entryAccepted": true,
+      "publication": "unpublished",
+      "scope": "wizard entry and progress; full listing authoring not re-executed in this acceptance"
+    }
+  },
+  "launch": {
+    "broadMoneyRelease": "hold",
+    "payoutCanary": "One reconciled live transfer already observed on 2026-10-07; no new transfer performed",
+    "remaining": [
+      "Friday cohort and dispatch/recovery acceptance",
+      "monitored money-alert receipt, acknowledgement and escalation",
+      "current provider/return evidence and release decision reconciliation",
+      "full agreement, final terms and publication decision"
+    ],
+    "unusedDiditLiveApp": "disconnected; no keys integrated; no support message sent"
+  }
+}
